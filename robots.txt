@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cassiauvalentin-glitch.github.io/recursos-ppi/sitemap.xml
+Sitemap: https://cassiauvalentin-glitch.github.io/estoicismo-practico/sitemap.xml
+Sitemap: https://cassiauvalentin-glitch.github.io/menu-semanal/sitemap.xml
+Sitemap: https://cassiauvalentin-glitch.github.io/calculadora-pan-dulce/sitemap.xml
+Sitemap: https://cassiauvalentin-glitch.github.io/cuanto-gasto-fumando/sitemap.xml
