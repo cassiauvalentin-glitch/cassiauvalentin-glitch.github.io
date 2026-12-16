@@ -97,6 +97,14 @@ https://cassiauvalentin-glitch.github.io/calculadora-ivu-puerto-rico/
 https://cassiauvalentin-glitch.github.io/calculadora-iva-paraguay/
 https://cassiauvalentin-glitch.github.io/calculadora-iva-el-salvador/
 https://cassiauvalentin-glitch.github.io/calculadora-iva-uruguay/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-argentina/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-colombia/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-peru/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-ecuador/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-chile/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-republica-dominicana/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-mexico/
+https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-uruguay/
 https://cassiauvalentin-glitch.github.io/c/ahorro-inversion/
 https://cassiauvalentin-glitch.github.io/c/prestamos/
 https://cassiauvalentin-glitch.github.io/c/trabajo/
