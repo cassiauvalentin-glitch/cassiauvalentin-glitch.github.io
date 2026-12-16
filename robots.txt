@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://cassiauvalentin-glitch.github.io/sitemap.xml
 Sitemap: https://cassiauvalentin-glitch.github.io/recursos-ppi/sitemap.xml
 Sitemap: https://cassiauvalentin-glitch.github.io/estoicismo-practico/sitemap.xml
 Sitemap: https://cassiauvalentin-glitch.github.io/menu-semanal/sitemap.xml
