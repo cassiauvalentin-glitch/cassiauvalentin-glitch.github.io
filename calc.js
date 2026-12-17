@@ -90,3 +90,6 @@
     else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { comp.textContent = "¡Enlace copiado!"; });
   });
 })();
+
+// Enlaces de afiliado con zona: solo se muestran a quien está en ese país.
+(function(){try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";document.querySelectorAll(".oferta[data-zona]").forEach(function(o){if(z.indexOf(o.dataset.zona)===0||(o.dataset.zona==="America/Argentina"&&z==="America/Buenos_Aires"))o.hidden=false;});}catch(e){}})();
