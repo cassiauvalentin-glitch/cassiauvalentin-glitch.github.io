@@ -147,6 +147,11 @@ https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-colombia/
 https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-peru/
 https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-chile/
 https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-espana/
+https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-ecuador/
+https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-uruguay/
+https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-guatemala/
+https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-republica-dominicana/
+https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-paraguay/
 https://cassiauvalentin-glitch.github.io/c/ahorro-inversion/
 https://cassiauvalentin-glitch.github.io/c/prestamos/
 https://cassiauvalentin-glitch.github.io/c/trabajo/
@@ -161,6 +166,7 @@ https://cassiauvalentin-glitch.github.io/pais/ecuador/
 https://cassiauvalentin-glitch.github.io/pais/espana/
 https://cassiauvalentin-glitch.github.io/pais/guatemala/
 https://cassiauvalentin-glitch.github.io/pais/mexico/
+https://cassiauvalentin-glitch.github.io/pais/paraguay/
 https://cassiauvalentin-glitch.github.io/pais/peru/
 https://cassiauvalentin-glitch.github.io/pais/republica-dominicana/
 https://cassiauvalentin-glitch.github.io/pais/uruguay/
