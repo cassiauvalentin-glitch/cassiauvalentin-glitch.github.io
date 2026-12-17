@@ -5,13 +5,22 @@
   var C = window.CALC, $ = function (id) { return document.getElementById(id); };
   var loc = C.locale || "es", mon = C.moneda || null;
 
-  function num(t) {
-    t = String(t == null ? "" : t).trim().replace(/\s|\$|%/g, "");
-    if (!t) return NaN;
+  // Separador decimal del país: coma en Argentina o España, punto en México o Perú.
+  var DEC = (new Intl.NumberFormat(loc).format(1.5).match(/[.,]/) || [","])[0];
+  // Lee lo que escribe la persona: 15000, 15.000, 15,000, 1.500,50, 1,500.50, S/ 1,200, 12,5 %.
+  function num(t, tipo) {
+    t = String(t == null ? "" : t).replace(/[a-z₡₲€$\/]+\.?/gi, "").replace(/[\s%'’]/g, "").replace("−", "-");
+    if (!/^-?[\d.,]*\d[\d.,]*$/.test(t)) return NaN;
     var c = t.lastIndexOf(","), p = t.lastIndexOf(".");
     if (c > -1 && p > -1) t = c > p ? t.replace(/\./g, "").replace(",", ".") : t.replace(/,/g, "");
-    else if (c > -1) t = /,\d{3}$/.test(t) && t.split(",").length > 2 ? t.replace(/,/g, "") : t.replace(",", ".");
-    else if (p > -1 && /^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
+    else if (c > -1 || p > -1) {
+      var sep = c > -1 ? "," : ".", partes = t.split(sep);
+      var miles = /^-?[1-9]\d{0,2}([.,]\d{3})+$/.test(t);
+      // «15,000» en plata o en cantidades enteras son quince mil en cualquier país; en lo demás manda la costumbre local.
+      if (miles && (partes.length > 2 || tipo === "dinero" || tipo === "entero" || sep !== DEC)) t = partes.join("");
+      else if (partes.length > 2) return NaN;
+      else t = partes.join(".");
+    }
     return Number(t);
   }
   function fmt(x, tipo) {
@@ -31,9 +40,9 @@
       var el = $("f-" + c.id);
       if (c.tipo === "select") { v[c.id] = isNaN(Number(el.value)) ? el.value : Number(el.value); return; }
       if (c.tipo === "check") { v[c.id] = el.checked; return; }
-      var n = num(el.value);
+      var n = num(el.value, c.tipo);
       if (isNaN(n) || (c.min != null && n < c.min) || (c.max != null && n > c.max)) {
-        if (!err) err = c.label + (c.min != null && c.max != null ? ": entre " + fmt(c.min) + " y " + fmt(c.max) : ": revisá el número");
+        if (!err) err = c.label + (c.min != null && c.max != null ? ": entre " + fmt(c.min) + " y " + fmt(c.max) : ": revisa el número");
       }
       v[c.id] = n;
     });
@@ -41,7 +50,11 @@
   }
   function calcular() {
     var l = leer(), box = $("res"), av = $("aviso");
-    if (l.err) { av.textContent = l.err; box.classList.add("gris"); return; }
+    if (l.err) {
+      av.textContent = l.err; box.classList.add("gris");
+      C.resultados.forEach(function (o) { var el = $("r-" + o.id); if (el) el.textContent = o.tipo === "tabla" ? "" : "—"; });
+      return;
+    }
     av.textContent = "";
     var r;
     try { r = f(l.v); } catch (e) { av.textContent = "No se pudo calcular con esos datos."; return; }
