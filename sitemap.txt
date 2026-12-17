@@ -153,5 +153,17 @@ https://cassiauvalentin-glitch.github.io/c/trabajo/
 https://cassiauvalentin-glitch.github.io/c/impuestos/
 https://cassiauvalentin-glitch.github.io/c/negocios/
 https://cassiauvalentin-glitch.github.io/c/hogar/
+https://cassiauvalentin-glitch.github.io/pais/argentina/
+https://cassiauvalentin-glitch.github.io/pais/chile/
+https://cassiauvalentin-glitch.github.io/pais/colombia/
+https://cassiauvalentin-glitch.github.io/pais/costa-rica/
+https://cassiauvalentin-glitch.github.io/pais/ecuador/
+https://cassiauvalentin-glitch.github.io/pais/espana/
+https://cassiauvalentin-glitch.github.io/pais/guatemala/
+https://cassiauvalentin-glitch.github.io/pais/mexico/
+https://cassiauvalentin-glitch.github.io/pais/peru/
+https://cassiauvalentin-glitch.github.io/pais/republica-dominicana/
+https://cassiauvalentin-glitch.github.io/pais/uruguay/
+https://cassiauvalentin-glitch.github.io/pais/
 https://cassiauvalentin-glitch.github.io/acerca/
 https://cassiauvalentin-glitch.github.io/privacidad/
