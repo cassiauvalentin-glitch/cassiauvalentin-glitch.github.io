@@ -181,6 +181,7 @@ https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-bolivia/
 https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-costa-rica/
 https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-panama/
 https://cassiauvalentin-glitch.github.io/calculadora-sueldo-neto-paraguay/
+https://cassiauvalentin-glitch.github.io/calculadora-indemnizacion-despido-el-salvador/
 https://cassiauvalentin-glitch.github.io/calculadora-indemnizacion-despido-paraguay/
 https://cassiauvalentin-glitch.github.io/calculadora-indemnizacion-despido-panama/
 https://cassiauvalentin-glitch.github.io/calculadora-horas-extras-honduras/
