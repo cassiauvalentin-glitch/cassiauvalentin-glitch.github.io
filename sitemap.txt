@@ -28,6 +28,13 @@ https://cassiauvalentin-glitch.github.io/calculadora-rentabilidad-alquiler/
 https://cassiauvalentin-glitch.github.io/calculadora-interes-compuesto-diario/
 https://cassiauvalentin-glitch.github.io/calculadora-millonario/
 https://cassiauvalentin-glitch.github.io/calculadora-costo-de-oportunidad/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-argentina/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-espana/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-uruguay/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-paraguay/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-costa-rica/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-republica-dominicana/
+https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-guatemala/
 https://cassiauvalentin-glitch.github.io/calculadora-hipoteca/
 https://cassiauvalentin-glitch.github.io/calculadora-cuanto-me-prestan-hipoteca/
 https://cassiauvalentin-glitch.github.io/calculadora-sistema-aleman/
