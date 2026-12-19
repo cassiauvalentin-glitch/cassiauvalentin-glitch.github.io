@@ -35,6 +35,12 @@ https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-paraguay/
 https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-costa-rica/
 https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-republica-dominicana/
 https://cassiauvalentin-glitch.github.io/calculadora-salario-minimo-guatemala/
+https://cassiauvalentin-glitch.github.io/calculadora-feriados-argentina/
+https://cassiauvalentin-glitch.github.io/calculadora-feriados-mexico/
+https://cassiauvalentin-glitch.github.io/calculadora-feriados-colombia/
+https://cassiauvalentin-glitch.github.io/calculadora-feriados-chile/
+https://cassiauvalentin-glitch.github.io/calculadora-feriados-peru/
+https://cassiauvalentin-glitch.github.io/calculadora-feriados-espana/
 https://cassiauvalentin-glitch.github.io/calculadora-hipoteca/
 https://cassiauvalentin-glitch.github.io/calculadora-cuanto-me-prestan-hipoteca/
 https://cassiauvalentin-glitch.github.io/calculadora-sistema-aleman/
