@@ -93,3 +93,13 @@
 
 // Enlaces de afiliado con zona: solo se muestran a quien está en ese país.
 (function(){try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";document.querySelectorAll(".oferta[data-zona]").forEach(function(o){if(z.indexOf(o.dataset.zona)===0||(o.dataset.zona==="America/Argentina"&&z==="America/Buenos_Aires"))o.hidden=false;});}catch(e){}})();
+
+// Celular: barra fija con el resultado principal mientras el recuadro de resultado no se ve.
+(function(){try{var res=document.getElementById("res");if(!res||!("IntersectionObserver" in window))return;var r1=res.querySelector(".r1 b");if(!r1)return;
+var m=document.createElement("div");m.id="mini";m.hidden=true;m.setAttribute("role","button");m.setAttribute("aria-label","Ver el resultado completo");
+var t=document.createElement("span");t.textContent=(res.querySelector(".r1").firstChild||{}).textContent||"Resultado";var v=document.createElement("b");m.appendChild(t);m.appendChild(v);document.body.appendChild(m);
+var tocado=false,visible=true;function pinta(){v.textContent=r1.textContent;m.hidden=visible||!tocado||r1.textContent==="—";}
+document.querySelectorAll("form.calc input, form.calc select").forEach(function(el){el.addEventListener("input",function(){tocado=true;pinta();});el.addEventListener("change",function(){tocado=true;pinta();});});
+new IntersectionObserver(function(es){visible=es[0].isIntersecting;pinta();}).observe(res);
+new MutationObserver(pinta).observe(r1,{childList:true,characterData:true,subtree:true});
+m.addEventListener("click",function(){res.scrollIntoView({behavior:"smooth",block:"center"});});}catch(e){}})();

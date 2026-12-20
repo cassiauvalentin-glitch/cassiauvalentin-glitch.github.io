@@ -40,6 +40,15 @@ h2{font-size:22px;margin:34px 0 8px}
 details{border-bottom:1px solid var(--b);padding:10px 0}summary{font-weight:600;cursor:pointer}
 .nota{font-size:14px;color:var(--g)}
 .pie{margin-top:48px;border-top:1px solid var(--b);background:var(--f);font-size:14px;color:var(--g);padding:18px 0}
-@media(max-width:440px){.top nav{display:none}}
+@media(max-width:440px){.top div{height:auto;flex-wrap:wrap;padding:10px 16px}.top nav{width:100%;overflow-x:auto;white-space:nowrap;padding-top:6px}.top nav a{margin:0 16px 0 0}}
+.fecha{font-size:13px;color:var(--g);margin:-6px 0 8px}
+.orienta{margin-top:10px}
+#mini{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--a);box-shadow:0 -4px 14px rgba(0,0,0,.1);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--g);cursor:pointer}
+#mini b{font-size:20px;color:var(--a)}
+#mini[hidden]{display:none}
+@media(min-width:700px){#mini{display:none!important}}
 .oferta{margin:20px 0;padding:12px 14px;border:1px solid var(--b);border-radius:10px;background:var(--f)}.oferta[hidden]{display:none}.oferta span{font-size:12px;color:var(--g);border:1px solid var(--b);border-radius:4px;padding:1px 6px}.oferta small{display:block;margin-top:4px;color:var(--g);font-size:13px}
 .rapida caption{text-align:left;font-size:13px;color:var(--g);padding:6px 8px}.rapida th:first-child{white-space:normal;text-align:left;min-width:90px;max-width:130px;position:sticky;left:0;background:#fff}.rapida thead th{white-space:normal;vertical-align:bottom}
+
+.anual{max-height:none}.anual th,.anual td{white-space:normal;text-align:left}
+@media(max-width:440px){.anual th,.anual td{padding:6px 6px;font-size:13px}}
